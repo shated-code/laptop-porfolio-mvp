@@ -1,0 +1,66 @@
+/*reset basico */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    text-align: center;
+}
+
+.laptop{
+    width: 500px;
+    height: 350px;
+    background: #222;
+    border-radius: 10px;
+    margin: 0 auto;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+.screen {
+    background: #111;
+    height: 80%;
+    border-radius: 10px 10px 0 0;
+    padding: 20px;
+}
+
+.screen h1 {
+    margin-bottom: 10px;
+}
+
+input{
+    padding: 8px;
+    margin: 10px 0;
+    width: 80%;
+    border: none;
+    border-radius: 5px;
+}
+
+button{
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #6a11cb;
+    color: white;
+    cursor: pointer;
+}
+
+.keyboard {
+    height: 20%;
+    background: #333;
+    border-radius: 0 0 10px 10px;
+}
+
